@@ -1,0 +1,10 @@
+{
+  "_INSTRUCTIONS": "NOT SENDABLE. Follow official Coupang product creation docs and category metadata. Remove this field and replace all placeholders with legitimate seller/account/product information.",
+  "vendorId": "REPLACE_WITH_VENDOR_ID",
+  "sellerProductName": "REPLACE_WITH_EXACT_APPROVED_PROPOSAL_NAME",
+  "saleStartedAt": "REPLACE_WITH_YYYY-MM-DDTHH:MM:SS",
+  "saleEndedAt": "REPLACE_WITH_YYYY-MM-DDTHH:MM:SS",
+  "returnCenterCode": "REPLACE_WITH_REAL_RETURN_CENTER_CODE",
+  "outboundShippingPlaceCode": "REPLACE_WITH_REAL_OUTBOUND_CODE",
+  "items": []
+}
