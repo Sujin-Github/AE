@@ -1,4 +1,4 @@
-# AI Commerce Agent v3 — 대시보드 고도화 (2026-12-01)
+# AI Commerce Agent
 
 **업그레이드 적용 방법과 새 기능은 먼저 [`UPDATE_GUIDE_KO.md`](UPDATE_GUIDE_KO.md)를 읽어 주세요.** 이 버전은 이전 MVP에 Instagram 자동 게시 패치와 Ownerclan JWT 패치를 병합하고, 경영 대시보드·전략 분석을 추가했습니다. 기존 `.env`와 `data` 폴더를 보존하세요.
 
